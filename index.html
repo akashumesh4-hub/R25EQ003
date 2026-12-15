@@ -1,18 +1,42 @@
-<section id="projects">
-    <h2>My Projects</h2>
-
-    <div class="project">
-        <h3>Student Management System</h3>
-        <p>A project to manage student information.</p>
-    </div>
-
-    <div class="project">
-        <h3>Rental Agreement Management System</h3>
-        <p>A website to manage rental agreements.</p>
-    </div>
-
-    <div class="project">
-        <h3>Agriculture Website</h3>
-        <p>A website providing information about agriculture.</p>
-    </div>
-</section>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Akash H U's student developer portfolio, projects and learning journey.">
+<title>Akash H U | Developer Portfolio</title>
+<style>
+:root{--navy:#10243a;--blue:#2563a6;--teal:#13a89e;--ink:#243447;--muted:#617184;--paper:#f5f8fc}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65}
+header{background:linear-gradient(130deg,#10243a,#1e5782);color:white;padding:54px 22px}.wrap{max-width:1000px;margin:auto;padding:0 22px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:42px}.brand{font-weight:800;letter-spacing:.4px}nav a{color:#eaf5ff;text-decoration:none;margin-left:18px;font-size:.95rem}
+.hero-tag{color:#8fe6dc;font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.8rem}h1{font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.08;margin:12px 0}.hero p{max-width:680px;color:#e0edf7;font-size:1.1rem}
+.btn{display:inline-block;margin:12px 10px 0 0;padding:11px 18px;border-radius:9px;background:var(--teal);color:#052d35;text-decoration:none;font-weight:700}.btn.secondary{background:transparent;border:1px solid #b7d8ec;color:white}
+section{padding:48px 0}.section-title{font-size:1.9rem;color:var(--navy);margin:0 0 8px}.lead{color:var(--muted);margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:18px;margin-top:24px}.card{background:white;padding:23px;border-radius:15px;box-shadow:0 8px 28px rgba(20,50,80,.07);border:1px solid #e7edf4}
+.card h3{margin:0 0 8px;color:#174a75}.pill{display:inline-block;background:#e3f6f3;color:#08756e;padding:4px 10px;border-radius:20px;font-size:.78rem;font-weight:700}
+.skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.skills span{background:white;border:1px solid #dce6ef;padding:8px 13px;border-radius:9px;color:#31516d}
+.callout{background:#e9f4fb;border-left:4px solid var(--blue);padding:18px 20px;border-radius:8px}a{color:var(--blue)}footer{background:var(--navy);color:#d6e5f1;padding:28px 0;text-align:center}
+@media(max-width:600px){nav a{margin:0 12px 0 0}}
+</style></head>
+<body>
+<header><div class="wrap">
+<nav><div class="brand">AKASH H U</div><div><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+<div class="hero"><div class="hero-tag">CSE Student · Developer in Progress</div><h1>Hi, I'm Akash.<br>I'm learning by building.</h1>
+<p>I'm a 3rd-semester Computer Science and Engineering student interested in programming, practical problem-solving and building technology that can help people.</p>
+<a class="btn" href="#projects">Explore my work</a><a class="btn secondary" href="https://github.com/akashumesh4-hub" target="_blank" rel="noopener">GitHub Profile</a></div>
+</div></header>
+<main>
+<section id="about"><div class="wrap"><h2 class="section-title">About Me</h2><p class="lead">A student developer focused on learning, experimenting and improving one project at a time.</p>
+<div class="callout">I am building my foundation in computer science through coursework, coding practice and collaborative project work. I value clear documentation, feedback and steady progress. My current learning goal is to become more confident with software development workflows, Git/GitHub and contributing to real projects.</div></div></section>
+<section id="projects" style="background:#edf3f8"><div class="wrap"><h2 class="section-title">Projects & Learning</h2><p class="lead">A selection of coursework and project work from my learning journey.</p><div class="grid">
+<article class="card"><span class="pill">Project concept / coursework</span><h3>FoodBridge</h3><p>A smart food-surplus redistribution platform concept intended to help connect surplus food from businesses with people who can benefit from it. The project explores how a digital platform can support a practical community need.</p><p><b>Focus:</b> problem understanding, platform planning and user-oriented thinking.</p></article>
+<article class="card"><span class="pill">GitHub learning</span><h3>Hello World Repository</h3><p>Introductory GitHub work: creating and sharing a first simple program while learning the basics of repositories and version control.</p><p>Repository link can be added after confirming the exact URL.</p></article>
+<article class="card"><span class="pill">Coding practice</span><h3>LeetCode Solutions</h3><p>A place to document coding practice and problem-solving progress. Practice problems help strengthen programming fundamentals and logical thinking.</p><p>Repository link can be added after confirming the exact URL.</p></article>
+<article class="card"><span class="pill">Collaboration</span><h3>Pair Programming & Collaboration Log</h3><p>Collaborative coursework helped me practise sharing work, communicating changes and recording what was learned during a coding task.</p><p><a href="https://github.com/akashumesh4-hub/R25EQ003" target="_blank" rel="noopener">View my R25EQ003 GitHub repository</a></p></article>
+</div></div></section>
+<section id="skills"><div class="wrap"><h2 class="section-title">Skills I'm Developing</h2><p class="lead">A learning-in-progress snapshot; these are areas I am studying, not professional certifications.</p>
+<div class="skills"><span>C Programming</span><span>C++ Fundamentals</span><span>Python Fundamentals</span><span>HTML & CSS Basics</span><span>Git & GitHub</span><span>Problem Solving</span><span>Database Fundamentals</span><span>Team Collaboration</span></div></div></section>
+<section id="goals" style="background:#edf3f8"><div class="wrap"><h2 class="section-title">My Learning Goal</h2><p>My goal is to strengthen my programming fundamentals, maintain a clear GitHub portfolio, contribute to beginner-friendly open-source issues and build useful projects with a team. I plan to keep documenting what I learn and improve through feedback.</p></div></section>
+<section id="contact"><div class="wrap"><h2 class="section-title">Contact & Links</h2><p class="lead">Connect with me through my developer profile.</p><div class="card"><p><b>GitHub:</b> <a href="https://github.com/akashumesh4-hub" target="_blank" rel="noopener">github.com/akashumesh4-hub</a></p><p>Add a preferred public email or LinkedIn link here if you want them displayed.</p></div></div></section>
+</main><footer><div class="wrap">© 2026 Akash H U · Student Developer Portfolio</div></footer>
+</body></html>
